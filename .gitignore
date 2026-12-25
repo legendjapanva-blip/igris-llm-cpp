@@ -1,0 +1,14 @@
+/build/
+/build-cuda/
+/build-cuda-local/
+/checkpoints/
+/logs/
+/.vs/
+*.tmp
+
+/data/*
+!/data/agent/
+/data/agent/*
+!/data/agent/system_tool_train.tsv
+!/data/agent/system_tool_valid.tsv
+!/data/agent/system_tool_test.tsv

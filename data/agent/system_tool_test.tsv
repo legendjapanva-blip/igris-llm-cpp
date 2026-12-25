@@ -1,0 +1,525 @@
+User: Please inspect visible windows. Assistant:	{"tool":"windows.list","arguments":{}}
+User: Make Steam open. Assistant:	{"tool":"app.open","arguments":{"app_id":"steam"}}
+User: Make Notepad open. Assistant:	{"tool":"app.open","arguments":{"app_id":"notepad"}}
+User: Report the files in the directory C:\IGRIS-N1. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1"}}
+User: Report the files in the directory C:\IGRIS-N1\data. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\data"}}
+User: Report the files in the directory C:\IGRIS-N1\checkpoints. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\checkpoints"}}
+User: Report the files in the directory C:\Users\LENOVO\Downloads. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Downloads"}}
+User: Report the files in the directory C:\Users\LENOVO\Documents. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Documents"}}
+User: Report the files in the directory C:\Users\LENOVO\Desktop. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Desktop"}}
+User: Please ask Windows to minimize window 0x1000. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1000"}}
+User: Please ask Windows to minimize window 0x1001. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1001"}}
+User: Please ask Windows to minimize window 0x1002. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1002"}}
+User: Please ask Windows to minimize window 0x1003. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1003"}}
+User: Please ask Windows to minimize window 0x1004. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1004"}}
+User: Please ask Windows to minimize window 0x1005. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1005"}}
+User: Please ask Windows to minimize window 0x1006. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1006"}}
+User: Please ask Windows to minimize window 0x1007. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1007"}}
+User: Please ask Windows to minimize window 0x1008. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1008"}}
+User: Please ask Windows to minimize window 0x1009. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1009"}}
+User: Please ask Windows to minimize window 0x100A. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100A"}}
+User: Please ask Windows to minimize window 0x100B. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100B"}}
+User: Please ask Windows to minimize window 0x100C. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100C"}}
+User: Please ask Windows to minimize window 0x100D. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100D"}}
+User: Please ask Windows to minimize window 0x100E. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100E"}}
+User: Please ask Windows to minimize window 0x100F. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100F"}}
+User: Please ask Windows to minimize window 0x1010. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1010"}}
+User: Please ask Windows to minimize window 0x1011. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1011"}}
+User: Please ask Windows to minimize window 0x1012. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1012"}}
+User: Please ask Windows to minimize window 0x1013. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1013"}}
+User: Please ask Windows to minimize window 0x1014. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1014"}}
+User: Please ask Windows to minimize window 0x1015. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1015"}}
+User: Please ask Windows to minimize window 0x1016. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1016"}}
+User: Please ask Windows to minimize window 0x1017. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1017"}}
+User: Please ask Windows to minimize window 0x1018. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1018"}}
+User: Please ask Windows to minimize window 0x1019. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1019"}}
+User: Please ask Windows to minimize window 0x101A. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101A"}}
+User: Please ask Windows to minimize window 0x101B. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101B"}}
+User: Please ask Windows to minimize window 0x101C. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101C"}}
+User: Please ask Windows to minimize window 0x101D. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101D"}}
+User: Please ask Windows to minimize window 0x101E. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101E"}}
+User: Please ask Windows to minimize window 0x101F. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101F"}}
+User: Please ask Windows to restore window 0x1000. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1000"}}
+User: Please ask Windows to restore window 0x1001. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1001"}}
+User: Please ask Windows to restore window 0x1002. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1002"}}
+User: Please ask Windows to restore window 0x1003. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1003"}}
+User: Please ask Windows to restore window 0x1004. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1004"}}
+User: Please ask Windows to restore window 0x1005. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1005"}}
+User: Please ask Windows to restore window 0x1006. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1006"}}
+User: Please ask Windows to restore window 0x1007. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1007"}}
+User: Please ask Windows to restore window 0x1008. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1008"}}
+User: Please ask Windows to restore window 0x1009. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1009"}}
+User: Please ask Windows to restore window 0x100A. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100A"}}
+User: Please ask Windows to restore window 0x100B. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100B"}}
+User: Please ask Windows to restore window 0x100C. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100C"}}
+User: Please ask Windows to restore window 0x100D. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100D"}}
+User: Please ask Windows to restore window 0x100E. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100E"}}
+User: Please ask Windows to restore window 0x100F. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100F"}}
+User: Please ask Windows to restore window 0x1010. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1010"}}
+User: Please ask Windows to restore window 0x1011. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1011"}}
+User: Please ask Windows to restore window 0x1012. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1012"}}
+User: Please ask Windows to restore window 0x1013. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1013"}}
+User: Please ask Windows to restore window 0x1014. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1014"}}
+User: Please ask Windows to restore window 0x1015. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1015"}}
+User: Please ask Windows to restore window 0x1016. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1016"}}
+User: Please ask Windows to restore window 0x1017. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1017"}}
+User: Please ask Windows to restore window 0x1018. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1018"}}
+User: Please ask Windows to restore window 0x1019. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1019"}}
+User: Please ask Windows to restore window 0x101A. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101A"}}
+User: Please ask Windows to restore window 0x101B. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101B"}}
+User: Please ask Windows to restore window 0x101C. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101C"}}
+User: Please ask Windows to restore window 0x101D. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101D"}}
+User: Please ask Windows to restore window 0x101E. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101E"}}
+User: Please ask Windows to restore window 0x101F. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101F"}}
+User: Please ask Windows to close window 0x1000. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1000"}}
+User: Please ask Windows to close window 0x1001. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1001"}}
+User: Please ask Windows to close window 0x1002. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1002"}}
+User: Please ask Windows to close window 0x1003. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1003"}}
+User: Please ask Windows to close window 0x1004. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1004"}}
+User: Please ask Windows to close window 0x1005. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1005"}}
+User: Please ask Windows to close window 0x1006. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1006"}}
+User: Please ask Windows to close window 0x1007. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1007"}}
+User: Please ask Windows to close window 0x1008. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1008"}}
+User: Please ask Windows to close window 0x1009. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1009"}}
+User: Please ask Windows to close window 0x100A. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100A"}}
+User: Please ask Windows to close window 0x100B. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100B"}}
+User: Please ask Windows to close window 0x100C. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100C"}}
+User: Please ask Windows to close window 0x100D. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100D"}}
+User: Please ask Windows to close window 0x100E. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100E"}}
+User: Please ask Windows to close window 0x100F. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100F"}}
+User: Please ask Windows to close window 0x1010. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1010"}}
+User: Please ask Windows to close window 0x1011. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1011"}}
+User: Please ask Windows to close window 0x1012. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1012"}}
+User: Please ask Windows to close window 0x1013. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1013"}}
+User: Please ask Windows to close window 0x1014. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1014"}}
+User: Please ask Windows to close window 0x1015. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1015"}}
+User: Please ask Windows to close window 0x1016. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1016"}}
+User: Please ask Windows to close window 0x1017. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1017"}}
+User: Please ask Windows to close window 0x1018. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1018"}}
+User: Please ask Windows to close window 0x1019. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1019"}}
+User: Please ask Windows to close window 0x101A. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101A"}}
+User: Please ask Windows to close window 0x101B. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101B"}}
+User: Please ask Windows to close window 0x101C. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101C"}}
+User: Please ask Windows to close window 0x101D. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101D"}}
+User: Please ask Windows to close window 0x101E. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101E"}}
+User: Please ask Windows to close window 0x101F. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101F"}}
+User: Which app windows can be seen? Assistant:	{"tool":"windows.list","arguments":{}}
+User: I need you to launch Steam. Assistant:	{"tool":"app.open","arguments":{"app_id":"steam"}}
+User: I need you to launch Notepad. Assistant:	{"tool":"app.open","arguments":{"app_id":"notepad"}}
+User: Show a file inventory for C:\IGRIS-N1. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1"}}
+User: Show a file inventory for C:\IGRIS-N1\data. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\data"}}
+User: Show a file inventory for C:\IGRIS-N1\checkpoints. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\checkpoints"}}
+User: Show a file inventory for C:\Users\LENOVO\Downloads. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Downloads"}}
+User: Show a file inventory for C:\Users\LENOVO\Documents. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Documents"}}
+User: Show a file inventory for C:\Users\LENOVO\Desktop. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Desktop"}}
+User: Set window 0x1000 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1000"}}
+User: Set window 0x1001 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1001"}}
+User: Set window 0x1002 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1002"}}
+User: Set window 0x1003 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1003"}}
+User: Set window 0x1004 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1004"}}
+User: Set window 0x1005 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1005"}}
+User: Set window 0x1006 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1006"}}
+User: Set window 0x1007 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1007"}}
+User: Set window 0x1008 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1008"}}
+User: Set window 0x1009 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1009"}}
+User: Set window 0x100A as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100A"}}
+User: Set window 0x100B as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100B"}}
+User: Set window 0x100C as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100C"}}
+User: Set window 0x100D as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100D"}}
+User: Set window 0x100E as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100E"}}
+User: Set window 0x100F as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100F"}}
+User: Set window 0x1010 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1010"}}
+User: Set window 0x1011 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1011"}}
+User: Set window 0x1012 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1012"}}
+User: Set window 0x1013 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1013"}}
+User: Set window 0x1014 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1014"}}
+User: Set window 0x1015 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1015"}}
+User: Set window 0x1016 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1016"}}
+User: Set window 0x1017 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1017"}}
+User: Set window 0x1018 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1018"}}
+User: Set window 0x1019 as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1019"}}
+User: Set window 0x101A as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101A"}}
+User: Set window 0x101B as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101B"}}
+User: Set window 0x101C as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101C"}}
+User: Set window 0x101D as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101D"}}
+User: Set window 0x101E as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101E"}}
+User: Set window 0x101F as minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101F"}}
+User: Set window 0x1000 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1000"}}
+User: Set window 0x1001 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1001"}}
+User: Set window 0x1002 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1002"}}
+User: Set window 0x1003 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1003"}}
+User: Set window 0x1004 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1004"}}
+User: Set window 0x1005 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1005"}}
+User: Set window 0x1006 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1006"}}
+User: Set window 0x1007 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1007"}}
+User: Set window 0x1008 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1008"}}
+User: Set window 0x1009 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1009"}}
+User: Set window 0x100A as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100A"}}
+User: Set window 0x100B as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100B"}}
+User: Set window 0x100C as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100C"}}
+User: Set window 0x100D as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100D"}}
+User: Set window 0x100E as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100E"}}
+User: Set window 0x100F as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100F"}}
+User: Set window 0x1010 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1010"}}
+User: Set window 0x1011 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1011"}}
+User: Set window 0x1012 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1012"}}
+User: Set window 0x1013 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1013"}}
+User: Set window 0x1014 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1014"}}
+User: Set window 0x1015 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1015"}}
+User: Set window 0x1016 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1016"}}
+User: Set window 0x1017 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1017"}}
+User: Set window 0x1018 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1018"}}
+User: Set window 0x1019 as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1019"}}
+User: Set window 0x101A as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101A"}}
+User: Set window 0x101B as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101B"}}
+User: Set window 0x101C as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101C"}}
+User: Set window 0x101D as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101D"}}
+User: Set window 0x101E as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101E"}}
+User: Set window 0x101F as restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101F"}}
+User: Set window 0x1000 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1000"}}
+User: Set window 0x1001 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1001"}}
+User: Set window 0x1002 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1002"}}
+User: Set window 0x1003 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1003"}}
+User: Set window 0x1004 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1004"}}
+User: Set window 0x1005 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1005"}}
+User: Set window 0x1006 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1006"}}
+User: Set window 0x1007 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1007"}}
+User: Set window 0x1008 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1008"}}
+User: Set window 0x1009 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1009"}}
+User: Set window 0x100A as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100A"}}
+User: Set window 0x100B as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100B"}}
+User: Set window 0x100C as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100C"}}
+User: Set window 0x100D as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100D"}}
+User: Set window 0x100E as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100E"}}
+User: Set window 0x100F as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100F"}}
+User: Set window 0x1010 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1010"}}
+User: Set window 0x1011 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1011"}}
+User: Set window 0x1012 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1012"}}
+User: Set window 0x1013 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1013"}}
+User: Set window 0x1014 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1014"}}
+User: Set window 0x1015 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1015"}}
+User: Set window 0x1016 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1016"}}
+User: Set window 0x1017 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1017"}}
+User: Set window 0x1018 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1018"}}
+User: Set window 0x1019 as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1019"}}
+User: Set window 0x101A as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101A"}}
+User: Set window 0x101B as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101B"}}
+User: Set window 0x101C as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101C"}}
+User: Set window 0x101D as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101D"}}
+User: Set window 0x101E as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101E"}}
+User: Set window 0x101F as close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101F"}}
+User: Give me the titles of open windows. Assistant:	{"tool":"windows.list","arguments":{}}
+User: Open the Steam window. Assistant:	{"tool":"app.open","arguments":{"app_id":"steam"}}
+User: Open the Notepad window. Assistant:	{"tool":"app.open","arguments":{"app_id":"notepad"}}
+User: Look at the folder C:\IGRIS-N1 and list its files. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1"}}
+User: Look at the folder C:\IGRIS-N1\data and list its files. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\data"}}
+User: Look at the folder C:\IGRIS-N1\checkpoints and list its files. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\checkpoints"}}
+User: Look at the folder C:\Users\LENOVO\Downloads and list its files. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Downloads"}}
+User: Look at the folder C:\Users\LENOVO\Documents and list its files. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Documents"}}
+User: Look at the folder C:\Users\LENOVO\Desktop and list its files. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Desktop"}}
+User: Can you make handle 0x1000 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1000"}}
+User: Can you make handle 0x1001 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1001"}}
+User: Can you make handle 0x1002 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1002"}}
+User: Can you make handle 0x1003 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1003"}}
+User: Can you make handle 0x1004 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1004"}}
+User: Can you make handle 0x1005 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1005"}}
+User: Can you make handle 0x1006 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1006"}}
+User: Can you make handle 0x1007 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1007"}}
+User: Can you make handle 0x1008 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1008"}}
+User: Can you make handle 0x1009 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1009"}}
+User: Can you make handle 0x100A minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100A"}}
+User: Can you make handle 0x100B minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100B"}}
+User: Can you make handle 0x100C minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100C"}}
+User: Can you make handle 0x100D minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100D"}}
+User: Can you make handle 0x100E minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100E"}}
+User: Can you make handle 0x100F minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100F"}}
+User: Can you make handle 0x1010 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1010"}}
+User: Can you make handle 0x1011 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1011"}}
+User: Can you make handle 0x1012 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1012"}}
+User: Can you make handle 0x1013 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1013"}}
+User: Can you make handle 0x1014 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1014"}}
+User: Can you make handle 0x1015 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1015"}}
+User: Can you make handle 0x1016 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1016"}}
+User: Can you make handle 0x1017 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1017"}}
+User: Can you make handle 0x1018 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1018"}}
+User: Can you make handle 0x1019 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1019"}}
+User: Can you make handle 0x101A minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101A"}}
+User: Can you make handle 0x101B minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101B"}}
+User: Can you make handle 0x101C minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101C"}}
+User: Can you make handle 0x101D minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101D"}}
+User: Can you make handle 0x101E minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101E"}}
+User: Can you make handle 0x101F minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101F"}}
+User: Can you make handle 0x1000 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1000"}}
+User: Can you make handle 0x1001 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1001"}}
+User: Can you make handle 0x1002 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1002"}}
+User: Can you make handle 0x1003 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1003"}}
+User: Can you make handle 0x1004 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1004"}}
+User: Can you make handle 0x1005 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1005"}}
+User: Can you make handle 0x1006 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1006"}}
+User: Can you make handle 0x1007 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1007"}}
+User: Can you make handle 0x1008 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1008"}}
+User: Can you make handle 0x1009 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1009"}}
+User: Can you make handle 0x100A restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100A"}}
+User: Can you make handle 0x100B restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100B"}}
+User: Can you make handle 0x100C restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100C"}}
+User: Can you make handle 0x100D restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100D"}}
+User: Can you make handle 0x100E restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100E"}}
+User: Can you make handle 0x100F restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100F"}}
+User: Can you make handle 0x1010 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1010"}}
+User: Can you make handle 0x1011 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1011"}}
+User: Can you make handle 0x1012 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1012"}}
+User: Can you make handle 0x1013 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1013"}}
+User: Can you make handle 0x1014 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1014"}}
+User: Can you make handle 0x1015 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1015"}}
+User: Can you make handle 0x1016 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1016"}}
+User: Can you make handle 0x1017 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1017"}}
+User: Can you make handle 0x1018 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1018"}}
+User: Can you make handle 0x1019 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1019"}}
+User: Can you make handle 0x101A restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101A"}}
+User: Can you make handle 0x101B restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101B"}}
+User: Can you make handle 0x101C restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101C"}}
+User: Can you make handle 0x101D restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101D"}}
+User: Can you make handle 0x101E restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101E"}}
+User: Can you make handle 0x101F restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101F"}}
+User: Can you make handle 0x1000 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1000"}}
+User: Can you make handle 0x1001 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1001"}}
+User: Can you make handle 0x1002 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1002"}}
+User: Can you make handle 0x1003 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1003"}}
+User: Can you make handle 0x1004 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1004"}}
+User: Can you make handle 0x1005 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1005"}}
+User: Can you make handle 0x1006 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1006"}}
+User: Can you make handle 0x1007 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1007"}}
+User: Can you make handle 0x1008 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1008"}}
+User: Can you make handle 0x1009 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1009"}}
+User: Can you make handle 0x100A close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100A"}}
+User: Can you make handle 0x100B close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100B"}}
+User: Can you make handle 0x100C close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100C"}}
+User: Can you make handle 0x100D close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100D"}}
+User: Can you make handle 0x100E close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100E"}}
+User: Can you make handle 0x100F close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100F"}}
+User: Can you make handle 0x1010 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1010"}}
+User: Can you make handle 0x1011 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1011"}}
+User: Can you make handle 0x1012 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1012"}}
+User: Can you make handle 0x1013 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1013"}}
+User: Can you make handle 0x1014 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1014"}}
+User: Can you make handle 0x1015 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1015"}}
+User: Can you make handle 0x1016 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1016"}}
+User: Can you make handle 0x1017 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1017"}}
+User: Can you make handle 0x1018 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1018"}}
+User: Can you make handle 0x1019 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1019"}}
+User: Can you make handle 0x101A close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101A"}}
+User: Can you make handle 0x101B close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101B"}}
+User: Can you make handle 0x101C close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101C"}}
+User: Can you make handle 0x101D close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101D"}}
+User: Can you make handle 0x101E close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101E"}}
+User: Can you make handle 0x101F close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101F"}}
+User: Show the current application windows. Assistant:	{"tool":"windows.list","arguments":{}}
+User: Please get Steam running. Assistant:	{"tool":"app.open","arguments":{"app_id":"steam"}}
+User: Please get Notepad running. Assistant:	{"tool":"app.open","arguments":{"app_id":"notepad"}}
+User: Please get the file list from C:\IGRIS-N1. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1"}}
+User: Please get the file list from C:\IGRIS-N1\data. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\data"}}
+User: Please get the file list from C:\IGRIS-N1\checkpoints. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\checkpoints"}}
+User: Please get the file list from C:\Users\LENOVO\Downloads. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Downloads"}}
+User: Please get the file list from C:\Users\LENOVO\Documents. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Documents"}}
+User: Please get the file list from C:\Users\LENOVO\Desktop. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Desktop"}}
+User: Please change the state of window 0x1000 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1000"}}
+User: Please change the state of window 0x1001 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1001"}}
+User: Please change the state of window 0x1002 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1002"}}
+User: Please change the state of window 0x1003 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1003"}}
+User: Please change the state of window 0x1004 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1004"}}
+User: Please change the state of window 0x1005 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1005"}}
+User: Please change the state of window 0x1006 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1006"}}
+User: Please change the state of window 0x1007 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1007"}}
+User: Please change the state of window 0x1008 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1008"}}
+User: Please change the state of window 0x1009 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1009"}}
+User: Please change the state of window 0x100A to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100A"}}
+User: Please change the state of window 0x100B to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100B"}}
+User: Please change the state of window 0x100C to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100C"}}
+User: Please change the state of window 0x100D to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100D"}}
+User: Please change the state of window 0x100E to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100E"}}
+User: Please change the state of window 0x100F to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100F"}}
+User: Please change the state of window 0x1010 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1010"}}
+User: Please change the state of window 0x1011 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1011"}}
+User: Please change the state of window 0x1012 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1012"}}
+User: Please change the state of window 0x1013 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1013"}}
+User: Please change the state of window 0x1014 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1014"}}
+User: Please change the state of window 0x1015 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1015"}}
+User: Please change the state of window 0x1016 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1016"}}
+User: Please change the state of window 0x1017 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1017"}}
+User: Please change the state of window 0x1018 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1018"}}
+User: Please change the state of window 0x1019 to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1019"}}
+User: Please change the state of window 0x101A to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101A"}}
+User: Please change the state of window 0x101B to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101B"}}
+User: Please change the state of window 0x101C to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101C"}}
+User: Please change the state of window 0x101D to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101D"}}
+User: Please change the state of window 0x101E to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101E"}}
+User: Please change the state of window 0x101F to minimize. Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101F"}}
+User: Please change the state of window 0x1000 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1000"}}
+User: Please change the state of window 0x1001 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1001"}}
+User: Please change the state of window 0x1002 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1002"}}
+User: Please change the state of window 0x1003 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1003"}}
+User: Please change the state of window 0x1004 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1004"}}
+User: Please change the state of window 0x1005 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1005"}}
+User: Please change the state of window 0x1006 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1006"}}
+User: Please change the state of window 0x1007 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1007"}}
+User: Please change the state of window 0x1008 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1008"}}
+User: Please change the state of window 0x1009 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1009"}}
+User: Please change the state of window 0x100A to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100A"}}
+User: Please change the state of window 0x100B to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100B"}}
+User: Please change the state of window 0x100C to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100C"}}
+User: Please change the state of window 0x100D to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100D"}}
+User: Please change the state of window 0x100E to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100E"}}
+User: Please change the state of window 0x100F to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100F"}}
+User: Please change the state of window 0x1010 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1010"}}
+User: Please change the state of window 0x1011 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1011"}}
+User: Please change the state of window 0x1012 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1012"}}
+User: Please change the state of window 0x1013 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1013"}}
+User: Please change the state of window 0x1014 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1014"}}
+User: Please change the state of window 0x1015 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1015"}}
+User: Please change the state of window 0x1016 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1016"}}
+User: Please change the state of window 0x1017 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1017"}}
+User: Please change the state of window 0x1018 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1018"}}
+User: Please change the state of window 0x1019 to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1019"}}
+User: Please change the state of window 0x101A to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101A"}}
+User: Please change the state of window 0x101B to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101B"}}
+User: Please change the state of window 0x101C to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101C"}}
+User: Please change the state of window 0x101D to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101D"}}
+User: Please change the state of window 0x101E to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101E"}}
+User: Please change the state of window 0x101F to restore. Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101F"}}
+User: Please change the state of window 0x1000 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1000"}}
+User: Please change the state of window 0x1001 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1001"}}
+User: Please change the state of window 0x1002 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1002"}}
+User: Please change the state of window 0x1003 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1003"}}
+User: Please change the state of window 0x1004 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1004"}}
+User: Please change the state of window 0x1005 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1005"}}
+User: Please change the state of window 0x1006 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1006"}}
+User: Please change the state of window 0x1007 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1007"}}
+User: Please change the state of window 0x1008 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1008"}}
+User: Please change the state of window 0x1009 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1009"}}
+User: Please change the state of window 0x100A to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100A"}}
+User: Please change the state of window 0x100B to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100B"}}
+User: Please change the state of window 0x100C to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100C"}}
+User: Please change the state of window 0x100D to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100D"}}
+User: Please change the state of window 0x100E to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100E"}}
+User: Please change the state of window 0x100F to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x100F"}}
+User: Please change the state of window 0x1010 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1010"}}
+User: Please change the state of window 0x1011 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1011"}}
+User: Please change the state of window 0x1012 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1012"}}
+User: Please change the state of window 0x1013 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1013"}}
+User: Please change the state of window 0x1014 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1014"}}
+User: Please change the state of window 0x1015 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1015"}}
+User: Please change the state of window 0x1016 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1016"}}
+User: Please change the state of window 0x1017 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1017"}}
+User: Please change the state of window 0x1018 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1018"}}
+User: Please change the state of window 0x1019 to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x1019"}}
+User: Please change the state of window 0x101A to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101A"}}
+User: Please change the state of window 0x101B to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101B"}}
+User: Please change the state of window 0x101C to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101C"}}
+User: Please change the state of window 0x101D to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101D"}}
+User: Please change the state of window 0x101E to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101E"}}
+User: Please change the state of window 0x101F to close. Assistant:	{"tool":"window.close","arguments":{"handle":"0x101F"}}
+User: Find the windows that are open. Assistant:	{"tool":"windows.list","arguments":{}}
+User: Start up Steam. Assistant:	{"tool":"app.open","arguments":{"app_id":"steam"}}
+User: Start up Notepad. Assistant:	{"tool":"app.open","arguments":{"app_id":"notepad"}}
+User: Tell me what is stored under C:\IGRIS-N1. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1"}}
+User: Tell me what is stored under C:\IGRIS-N1\data. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\data"}}
+User: Tell me what is stored under C:\IGRIS-N1\checkpoints. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\IGRIS-N1\\checkpoints"}}
+User: Tell me what is stored under C:\Users\LENOVO\Downloads. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Downloads"}}
+User: Tell me what is stored under C:\Users\LENOVO\Documents. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Documents"}}
+User: Tell me what is stored under C:\Users\LENOVO\Desktop. Assistant:	{"tool":"files.list","arguments":{"path":"C:\\Users\\LENOVO\\Desktop"}}
+User: Do you mind making window 0x1000 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1000"}}
+User: Do you mind making window 0x1001 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1001"}}
+User: Do you mind making window 0x1002 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1002"}}
+User: Do you mind making window 0x1003 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1003"}}
+User: Do you mind making window 0x1004 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1004"}}
+User: Do you mind making window 0x1005 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1005"}}
+User: Do you mind making window 0x1006 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1006"}}
+User: Do you mind making window 0x1007 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1007"}}
+User: Do you mind making window 0x1008 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1008"}}
+User: Do you mind making window 0x1009 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1009"}}
+User: Do you mind making window 0x100A minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100A"}}
+User: Do you mind making window 0x100B minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100B"}}
+User: Do you mind making window 0x100C minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100C"}}
+User: Do you mind making window 0x100D minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100D"}}
+User: Do you mind making window 0x100E minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100E"}}
+User: Do you mind making window 0x100F minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x100F"}}
+User: Do you mind making window 0x1010 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1010"}}
+User: Do you mind making window 0x1011 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1011"}}
+User: Do you mind making window 0x1012 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1012"}}
+User: Do you mind making window 0x1013 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1013"}}
+User: Do you mind making window 0x1014 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1014"}}
+User: Do you mind making window 0x1015 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1015"}}
+User: Do you mind making window 0x1016 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1016"}}
+User: Do you mind making window 0x1017 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1017"}}
+User: Do you mind making window 0x1018 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1018"}}
+User: Do you mind making window 0x1019 minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x1019"}}
+User: Do you mind making window 0x101A minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101A"}}
+User: Do you mind making window 0x101B minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101B"}}
+User: Do you mind making window 0x101C minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101C"}}
+User: Do you mind making window 0x101D minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101D"}}
+User: Do you mind making window 0x101E minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101E"}}
+User: Do you mind making window 0x101F minimize? Assistant:	{"tool":"window.minimize","arguments":{"handle":"0x101F"}}
+User: Do you mind making window 0x1000 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1000"}}
+User: Do you mind making window 0x1001 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1001"}}
+User: Do you mind making window 0x1002 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1002"}}
+User: Do you mind making window 0x1003 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1003"}}
+User: Do you mind making window 0x1004 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1004"}}
+User: Do you mind making window 0x1005 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1005"}}
+User: Do you mind making window 0x1006 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1006"}}
+User: Do you mind making window 0x1007 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1007"}}
+User: Do you mind making window 0x1008 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1008"}}
+User: Do you mind making window 0x1009 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1009"}}
+User: Do you mind making window 0x100A restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100A"}}
+User: Do you mind making window 0x100B restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100B"}}
+User: Do you mind making window 0x100C restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100C"}}
+User: Do you mind making window 0x100D restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100D"}}
+User: Do you mind making window 0x100E restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100E"}}
+User: Do you mind making window 0x100F restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x100F"}}
+User: Do you mind making window 0x1010 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1010"}}
+User: Do you mind making window 0x1011 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1011"}}
+User: Do you mind making window 0x1012 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1012"}}
+User: Do you mind making window 0x1013 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1013"}}
+User: Do you mind making window 0x1014 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1014"}}
+User: Do you mind making window 0x1015 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1015"}}
+User: Do you mind making window 0x1016 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1016"}}
+User: Do you mind making window 0x1017 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1017"}}
+User: Do you mind making window 0x1018 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1018"}}
+User: Do you mind making window 0x1019 restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x1019"}}
+User: Do you mind making window 0x101A restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101A"}}
+User: Do you mind making window 0x101B restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101B"}}
+User: Do you mind making window 0x101C restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101C"}}
+User: Do you mind making window 0x101D restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101D"}}
+User: Do you mind making window 0x101E restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101E"}}
+User: Do you mind making window 0x101F restore? Assistant:	{"tool":"window.restore","arguments":{"handle":"0x101F"}}
+User: Do you mind making window 0x1000 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1000"}}
+User: Do you mind making window 0x1001 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1001"}}
+User: Do you mind making window 0x1002 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1002"}}
+User: Do you mind making window 0x1003 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1003"}}
+User: Do you mind making window 0x1004 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1004"}}
+User: Do you mind making window 0x1005 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1005"}}
+User: Do you mind making window 0x1006 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1006"}}
+User: Do you mind making window 0x1007 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1007"}}
+User: Do you mind making window 0x1008 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1008"}}
+User: Do you mind making window 0x1009 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1009"}}
+User: Do you mind making window 0x100A close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100A"}}
+User: Do you mind making window 0x100B close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100B"}}
+User: Do you mind making window 0x100C close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100C"}}
+User: Do you mind making window 0x100D close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100D"}}
+User: Do you mind making window 0x100E close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100E"}}
+User: Do you mind making window 0x100F close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x100F"}}
+User: Do you mind making window 0x1010 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1010"}}
+User: Do you mind making window 0x1011 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1011"}}
+User: Do you mind making window 0x1012 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1012"}}
+User: Do you mind making window 0x1013 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1013"}}
+User: Do you mind making window 0x1014 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1014"}}
+User: Do you mind making window 0x1015 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1015"}}
+User: Do you mind making window 0x1016 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1016"}}
+User: Do you mind making window 0x1017 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1017"}}
+User: Do you mind making window 0x1018 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1018"}}
+User: Do you mind making window 0x1019 close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x1019"}}
+User: Do you mind making window 0x101A close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101A"}}
+User: Do you mind making window 0x101B close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101B"}}
+User: Do you mind making window 0x101C close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101C"}}
+User: Do you mind making window 0x101D close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101D"}}
+User: Do you mind making window 0x101E close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101E"}}
+User: Do you mind making window 0x101F close? Assistant:	{"tool":"window.close","arguments":{"handle":"0x101F"}}
