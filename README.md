@@ -19,18 +19,18 @@ mean the model is fluent; results still need careful evaluation.
 Run in PowerShell from the repository root:
 
 ```powershell
-cmake -S . -B build-cuda-local -DIGRIS_ENABLE_CUDA=ON
-cmake --build build-cuda-local --config Release --target igris_create_60m_checkpoint
-cmake --build build-cuda-local --config Release --target igris_lm_cuda_sft
+cmake -S . -B build-cuda -DIGRIS_ENABLE_CUDA=ON
+cmake --build build-cuda --config Release --target igris_create_60m_checkpoint
+cmake --build build-cuda --config Release --target igris_lm_cuda_sft
 
 create a fresh 60M checkpoint 
 random intialization not a trained 
-.\build-cuda-local\bin\Release\igris_create_60m_checkpoint.exe `
+.\build-cuda\bin\Release\igris_create_60m_checkpoint.exe `
     .\checkpoints\igris_60m_base\step_0.txt
 
 for a eight hour scored Q&A training 
 
-.\build-cuda-local\bin\Release\igris_lm_cuda_sft.exe train `
+.\build-cuda\bin\Release\igris_lm_cuda_sft.exe train `
     .\data\agent\system_tool_train.tsv `
     .\data\agent\system_tool_valid.tsv `
     .\checkpoints\scored_qa_8h `
